@@ -50,6 +50,16 @@ output "requires" {
       name     = juju_application.mongos_k8s.name
       endpoint = "ldap-certificate-transfer"
     }
+    oauth = {
+      kind     = "endpoint"
+      name     = juju_application.mongos_k8s.name
+      endpoint = "oauth"
+    }
+    oauth_certificate_transfer = {
+      kind     = "endpoint"
+      name     = juju_application.mongos_k8s.name
+      endpoint = "oauth-certificate-transfer"
+    }
     peer_certificates = {
       kind     = "endpoint"
       name     = juju_application.mongos_k8s.name
